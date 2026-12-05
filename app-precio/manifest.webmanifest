@@ -1,0 +1,15 @@
+{
+  "name": "Precio Rentable Express",
+  "short_name": "Precio Express",
+  "description": "Calcula cuánto cobrar, cuánto ganas y hasta dónde puedes hacer descuentos.",
+  "lang": "es",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF8F3",
+  "theme_color": "#B0175A",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
