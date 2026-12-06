@@ -394,8 +394,26 @@ footer{padding:30px 0 110px;background:var(--ink);color:#C9BCB4;text-align:cente
   .shot .phone img{border-top-width:18px}.shot .phone::before{top:9px;width:40px;height:11px}
 }
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1021203183757396');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1021203183757396&ev=PageView&noscript=1"
+/></noscript>
+
 
 <!-- HERO -->
 <section class="hero">
@@ -633,7 +651,7 @@ footer{padding:30px 0 110px;background:var(--ink);color:#C9BCB4;text-align:cente
         <span class="amt">US$12,90</span>
         <span class="tag">Pago único · Sin mensualidades</span>
       </div>
-      <a class="cta" href="LINK_DEL_CHECKOUT" style="width:100%">QUIERO CALCULAR MIS PRECIOS RENTABLES<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="cta" href="https://pay.hotmart.com/J108813836N?checkoutMode=10" style="width:100%">QUIERO CALCULAR MIS PRECIOS RENTABLES<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <div class="pay"><span>🔒 Compra 100% segura</span><span>⚡ Acceso inmediato por e-mail</span><span>🛡️ Garantía de 7 días</span></div>
     </div>
   </div>
@@ -677,7 +695,7 @@ footer{padding:30px 0 110px;background:var(--ink);color:#C9BCB4;text-align:cente
     <h2 class="h2">Tu esfuerzo merece convertirse en ganancias. No solamente en pedidos.</h2>
     <p style="font-size:19px;color:#FCE4EE">No comenzaste tu negocio para trabajar todos los días sin saber cuánto dinero queda para ti. Comenzaste para construir algo tuyo, tener independencia y vivir de tu talento.</p>
     <p style="font-size:20px;font-weight:700">El primer paso es conocer tus números.</p>
-    <a class="cta" href="LINK_DEL_CHECKOUT" style="margin-top:6px">EMPEZAR HOY POR US$12,90</a>
+    <a class="cta" href="https://pay.hotmart.com/J108813836N?checkoutMode=10" style="margin-top:6px">EMPEZAR HOY POR US$12,90</a>
     <p style="font-size:14px;color:#FCE4EE">Pago único · Acceso inmediato · Garantía de 7 días</p>
   </div>
 </section>
@@ -696,6 +714,7 @@ footer{padding:30px 0 110px;background:var(--ink);color:#C9BCB4;text-align:cente
   var st=document.getElementById('sticky'),hero=document.querySelector('.hero'),off=document.getElementById('oferta');
   function upd(){var y=window.scrollY,h=hero.offsetHeight,o=off.getBoundingClientRect();st.classList.toggle('on',y>h-100&&!(o.top<window.innerHeight&&o.bottom>0));}
   window.addEventListener('scroll',upd,{passive:true});upd();
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');if(a&&window.fbq)fbq('track','InitiateCheckout',{value:12.90,currency:'USD'});});
   var tr=document.querySelector('.track');if(tr){[].slice.call(tr.children).forEach(function(n){var c=n.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelector('img').alt='';tr.appendChild(c);});}
 
   // DEMO
