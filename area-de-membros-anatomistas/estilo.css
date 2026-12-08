@@ -237,3 +237,14 @@ body.buscando .bonus-faixa { margin-top: 30px; }
   .painel-topo { margin-top: 16px; }
   .painel-topo .progresso { flex-basis: 100%; }
 }
+
+/* ---------- "ver mais" (página mais leve) ---------- */
+.modulo:not(.aberto) .cartao.extra { display: none; }
+body.buscando .modulo .cartao.extra:not([hidden]) { display: block; }
+body.buscando .ver-mais { display: none; }
+.ver-mais {
+  display: block; margin: 16px auto 0; font: inherit; font-weight: 800; font-size: 17px; cursor: pointer;
+  color: var(--cor, var(--lilas-forte)); background: #fff; border: 3px solid currentColor; border-radius: 99px;
+  padding: 9px 24px; box-shadow: 0 4px 0 rgba(30, 58, 110, .12);
+}
+.ver-mais:focus-visible { outline: 4px solid #FFD23F; outline-offset: 2px; }

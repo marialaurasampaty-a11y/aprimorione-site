@@ -1,6 +1,8 @@
 // Pasta onde o site mora. Vazio = os arquivos estão ao lado (teste local).
 // No site publicado, o index.html e o atividade.html definem window.RAIZ.
 const RAIZ = window.RAIZ || ''
+// Quantos cartões cada módulo mostra antes do "Ver mais" (deixa a página leve no celular).
+const VISIVEIS = 8
 
 // Progresso guardado no próprio aparelho (não há login).
 const CHAVE = 'pequenos-anatomistas:feitas'
@@ -95,12 +97,13 @@ function montarInicio() {
         ${bonus && m.pdfCompleto ? `<a class="botao claro baixar-bonus" href="${RAIZ}${m.pdfCompleto}" download>⬇ Baixar o ${esc(m.rotulo.toLowerCase())} completo</a>` : ''}
         <div class="grade">
           ${m.atividades.map(([id, titulo], i) => `
-            <a class="cartao ${feitas.has(id) ? 'feito' : ''}" href="${RAIZ}atividade.html?id=${id}" data-busca="${esc(normalizar(`${titulo} ${m.titulo} ${(window.PALAVRAS || {})[id] || ''}`))}">
-              <img src="${RAIZ}miniaturas/${id}.jpg" alt="" loading="lazy" width="${largura}" height="${altura}" style="aspect-ratio:${largura}/${altura}">
+            <a class="cartao ${feitas.has(id) ? 'feito' : ''} ${i >= VISIVEIS ? 'extra' : ''}" href="${RAIZ}atividade.html?id=${id}" data-busca="${esc(normalizar(`${titulo} ${m.titulo} ${(window.PALAVRAS || {})[id] || ''}`))}">
+              <img src="${RAIZ}miniaturas/${id}.webp" alt="" loading="lazy" decoding="async" width="${largura}" height="${altura}" style="aspect-ratio:${largura}/${altura}">
               <span class="selo" aria-hidden="true">✓</span>
               <div class="nome"><span class="numero">${bonus ? 'Página' : 'Atividade'} ${i + 1}</span>${esc(titulo)}${feitas.has(id) ? '<span class="sr-only"> (feita)</span>' : ''}</div>
             </a>`).join('')}
         </div>
+        ${m.atividades.length > VISIVEIS ? `<button type="button" class="ver-mais" data-modulo="${m.id}" aria-expanded="false">Ver mais ${m.atividades.length - VISIVEIS} ${bonus ? 'páginas' : 'atividades'} ▾</button>` : ''}
       </section>`
   }
 
@@ -118,6 +121,18 @@ function montarInicio() {
       montarInicio()
     }
   }
+
+  // "Ver mais": cada módulo mostra só os primeiros cartões até a pessoa pedir o resto.
+  document.querySelectorAll('.ver-mais').forEach((botao) => {
+    botao.onclick = () => {
+      const modulo = botao.closest('.modulo')
+      const aberto = modulo.classList.toggle('aberto')
+      botao.setAttribute('aria-expanded', String(aberto))
+      const resto = modulo.querySelectorAll('.cartao.extra').length
+      botao.textContent = aberto ? 'Mostrar menos ▴' : `Ver mais ${resto} ${modulo.classList.contains('modulo-bonus') ? 'páginas' : 'atividades'} ▾`
+      if (!aberto) modulo.scrollIntoView({ block: 'start', behavior: 'smooth' })
+    }
+  })
 
   const campo = document.querySelector('#busca')
   campo.oninput = () => filtrar(campo.value)
@@ -183,7 +198,7 @@ function montarAtividade() {
   document.querySelectorAll('[data-titulo]').forEach((el) => { el.textContent = a.titulo })
   document.querySelectorAll('[data-descricao]').forEach((el) => { el.textContent = ehBonus ? `${m.titulo}: ${m.descricao}` : m.descricao })
   const img = document.querySelector('#folha')
-  img.src = `${RAIZ}paginas/${id}.jpg`
+  img.src = `${RAIZ}paginas/${id}.webp`
   img.alt = `Folha da atividade: ${a.titulo}`
   document.querySelectorAll('[data-pdf]').forEach((el) => {
     el.href = `${RAIZ}pdf/${id}.pdf`
