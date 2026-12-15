@@ -306,13 +306,29 @@
   janela.addEventListener('click', (e) => { if (e.target === janela) fecharJanela() })
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !janela.hidden) fecharJanela() })
 
-  // Pop-up de saída: uma vez por visita, depois de 8 s na página.
-  // No computador: o mouse sai pelo topo da janela. No celular: a pessoa sobe a página rápido.
+  // Pop-up de saída com o Completo a R$ 17: no máximo 1 vez a cada 24 h por aparelho.
+  // Abre quando: o mouse sai pelo topo (computador), a pessoa sobe a página rápido (celular)
+  // ou aperta o botão "voltar" do celular/navegador.
   const inicio = Date.now()
+  const podeSaida = () => !(jaMostrouSaida || comprou || !janela.hidden || lerVisto())
   function tentarSaida() {
-    if (jaMostrouSaida || comprou || !janela.hidden || Date.now() - inicio < 15000 || lerVisto()) return
+    if (!podeSaida() || Date.now() - inicio < 8000) return
     abrirJanela('saida')
   }
+  // Botão voltar: guarda um passo extra no histórico depois do primeiro toque na página.
+  let voltarArmado = false
+  const armarVoltar = () => {
+    if (voltarArmado || !podeSaida()) return
+    voltarArmado = true
+    history.pushState({ pa: 'saida' }, '', location.href)
+  }
+  ;['pointerdown', 'keydown', 'scroll'].forEach((ev) => addEventListener(ev, armarVoltar, { once: true, passive: true }))
+  addEventListener('popstate', () => {
+    if (!voltarArmado) return
+    voltarArmado = false
+    if (podeSaida()) abrirJanela('saida')
+    else history.back()   // já viu o desconto: deixa sair na hora
+  })
   document.addEventListener('mouseout', (e) => { if (!e.relatedTarget && e.clientY <= 0) tentarSaida() })
   let ultimoY = scrollY, ultimoT = Date.now()
   addEventListener('scroll', () => {
