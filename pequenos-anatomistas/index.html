@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pequenos Anatomistas · Anatomia Humana para Crianças</title>
-  <meta name="description" content="45 atividades ilustradas para a criança aprender como o corpo humano funciona brincando: ler, nomear, combinar, colorir, desenhar e completar. R$ 27, acesso imediato.">
+  <meta name="description" content="45 atividades ilustradas para a criança aprender como o corpo humano funciona brincando: ler, nomear, combinar, colorir, desenhar e completar. A partir de R$ 9,90, acesso imediato.">
   <meta property="og:title" content="Pequenos Anatomistas · Anatomia Humana para Crianças">
   <meta property="og:description" content="45 atividades para aprender o corpo humano brincando. Na tela ou impressas.">
   <meta property="og:image" content="https://aprimorione.com.br/pequenos-anatomistas/img/p01.jpg">
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/pequenos-anatomistas/estilo.css?v=3">
+  <link rel="stylesheet" href="/pequenos-anatomistas/estilo.css?v=4">
   <!-- Meta Pixel Code -->
   <script>
   !function(f,b,e,v,n,t,s)
@@ -41,7 +41,6 @@
       <h1>Seu filho aprende como o corpo humano funciona <span class="destaque">brincando de pintar, desenhar e completar</span></h1>
       <p class="subtitulo">São 45 atividades ilustradas, do coração ao cérebro, para fazer na tela do celular ou imprimir. A criança marca cada uma que termina e vê o progresso dela crescer.</p>
       <div class="hero-acao">
-        <a class="botao grande" data-comprar href="#oferta">Quero as 45 atividades por R$ 27</a>
         <p class="micro">✓ Acesso imediato &nbsp;·&nbsp; ✓ Pagamento único &nbsp;·&nbsp; ✓ 7 dias de garantia</p>
       </div>
     </div>
@@ -113,37 +112,69 @@
 <!-- ============ BÔNUS (aparece quando houver bônus em BONUS, no fim da página) ============ -->
 <section class="secao" id="secao-bonus" hidden>
   <div class="container">
-    <h2 class="titulo-secao">E ainda leva <span class="destaque">de presente</span></h2>
+    <h2 class="titulo-secao">No Plano Completo, ainda leva <span class="destaque">de presente</span></h2>
     <div class="bonus" id="lista-bonus"></div>
   </div>
 </section>
 
-<!-- ============ OFERTA ============ -->
+<!-- ============ OFERTA: DOIS PLANOS ============ -->
 <section class="secao oferta-fundo" id="oferta">
   <div class="container">
-    <div class="oferta">
-      <img class="oferta-kit" src="/pequenos-anatomistas/img/kit.jpg" srcset="/pequenos-anatomistas/img/kit-celular.jpg 800w, /pequenos-anatomistas/img/kit.jpg 1400w" sizes="(max-width: 900px) 100vw, 820px" alt="O kit completo: livro Anatomia Humana para Crianças, bônus 1 com 80 flashcards do corpo humano e bônus 2 Meu Corpo em Cores com 36 páginas para colorir" width="1400" height="788" loading="lazy">
-      <div class="oferta-texto">
-        <h2>Pequenos Anatomistas</h2>
-        <ul class="checks">
+    <img class="oferta-kit-solta" src="/pequenos-anatomistas/img/kit.jpg" srcset="/pequenos-anatomistas/img/kit-celular.jpg 800w, /pequenos-anatomistas/img/kit.jpg 1400w" sizes="(max-width: 900px) 100vw, 820px" alt="O kit completo: livro Anatomia Humana para Crianças, bônus 1 com 80 flashcards do corpo humano e bônus 2 Meu Corpo em Cores com 36 páginas para colorir" width="1400" height="788" loading="lazy">
+    <h2 class="titulo-secao claro">Escolha seu plano</h2>
+    <div class="planos">
+      <div class="plano">
+        <h3>Plano Básico</h3>
+        <div class="plano-preco"><small>R$</small>9<sup>,90</sup></div>
+        <p class="plano-apoio">Pagamento único</p>
+        <ul class="lista-plano">
           <li>45 atividades em 6 módulos</li>
           <li>Na tela ou impressas, com o PDF de cada folha</li>
           <li>O livro completo em PDF para baixar</li>
-          <li>Progresso com ✓ em cada atividade feita</li>
-          <li id="check-bonus" hidden></li>
+          <li class="nao">Sem o bônus Flashcards (80 cartas)</li>
+          <li class="nao">Sem o bônus Meu Corpo em Cores</li>
+          <li class="nao">Sem atualizações futuras</li>
         </ul>
-        <div class="preco">
-          <span class="preco-rotulo">Pagamento único</span>
-          <span class="preco-valor"><small>R$</small>27</span>
-          <span class="preco-apoio">R$ 0,60 por atividade</span>
-        </div>
-        <a class="botao grande" data-comprar href="#oferta">Quero as 45 atividades</a>
-        <p class="sem-link" id="sem-link" hidden>O link de pagamento ainda não foi ligado.</p>
-        <p class="micro escuro">🔒 Pagamento seguro &nbsp;·&nbsp; Acesso imediato pelo link</p>
+        <button type="button" class="botao secundario" id="botao-basico">Quero só as atividades</button>
+      </div>
+      <div class="plano destaque-plano">
+        <span class="selo-plano">Recomendado</span>
+        <h3>Plano Completo</h3>
+        <div class="plano-preco"><small>R$</small>27<sup>,00</sup></div>
+        <p class="plano-apoio">Pagamento único · acesso imediato</p>
+        <ul class="lista-plano">
+          <li>45 atividades em 6 módulos</li>
+          <li>Na tela ou impressas, com o PDF de cada folha</li>
+          <li>O livro completo em PDF para baixar</li>
+          <li><b>Bônus 1:</b> Flashcards (80 cartas)</li>
+          <li><b>Bônus 2:</b> Meu Corpo em Cores (36 páginas)</li>
+          <li>Atualizações futuras incluídas</li>
+        </ul>
+        <a class="botao grande" data-plano="completo" href="#oferta">Quero o plano completo</a>
       </div>
     </div>
+    <p class="sem-link" id="sem-link" hidden>Algum link de pagamento ainda não foi ligado.</p>
+    <p class="micro claro-centro">🔒 Pagamento seguro &nbsp;·&nbsp; Acesso imediato pelo link &nbsp;·&nbsp; 7 dias de garantia</p>
   </div>
 </section>
+
+<!-- Janela de desconto: aparece ao clicar no Plano Básico (downsell) e quando a pessoa vai sair da página -->
+<div class="janela-fundo" id="janela" hidden>
+  <div class="janela" role="dialog" aria-modal="true" aria-labelledby="janela-titulo">
+    <button type="button" class="janela-fechar" id="janela-fechar" aria-label="Fechar">×</button>
+    <div class="janela-icone" id="janela-icone">⚠️</div>
+    <h2 id="janela-titulo">Peraí! Tem certeza?</h2>
+    <p id="janela-texto"></p>
+    <div class="janela-oferta">
+      <strong>Oferta única: Plano Completo</strong>
+      <s>R$ 27,00</s>
+      <span class="janela-preco">R$ 17,00</span>
+      <small>Pagamento único · 45 atividades · os 2 bônus · atualizações</small>
+    </div>
+    <a class="botao grande" data-plano="desconto" href="#oferta">Quero o completo por R$ 17</a>
+    <a class="janela-nao" id="janela-nao" href="#oferta"></a>
+  </div>
+</div>
 
 <!-- ============ GARANTIA ============ -->
 <section class="secao">
@@ -161,6 +192,7 @@
   <div class="container estreito">
     <h2 class="titulo-secao">Perguntas <span class="destaque">frequentes</span></h2>
     <div class="faq">
+      <details><summary>Qual a diferença entre os planos?</summary><p>Os dois têm as 45 atividades e o livro em PDF. O Plano Completo também traz os 2 bônus (Flashcards com 80 cartas e Meu Corpo em Cores com 36 páginas) e as atualizações futuras.</p></details>
       <details><summary>Como eu recebo o material?</summary><p>Logo depois do pagamento você recebe o link da área. É só abrir: não tem cadastro nem senha.</p></details>
       <details><summary>Preciso imprimir?</summary><p>Não. Dá para ver todas as atividades na tela. Para pintar e desenhar no papel, cada atividade tem um botão para baixar o PDF daquela folha, e o livro completo também está lá para baixar.</p></details>
       <details><summary>Funciona no celular?</summary><p>Sim: no celular, no tablet e no computador.</p></details>
@@ -175,7 +207,7 @@
 <section class="secao final">
   <div class="container">
     <h2>Uma tarde de lápis de cor hoje, <span class="destaque">um pequeno anatomista amanhã</span></h2>
-    <a class="botao grande" data-comprar href="#oferta">Quero as 45 atividades por R$ 27</a>
+    <a class="botao grande" href="#oferta">Escolher meu plano</a>
   </div>
 </section>
 
@@ -187,14 +219,19 @@
 
 <!-- Botão fixo no celular -->
 <div class="barra-compra" id="barra-compra">
-  <span><strong>R$ 27</strong> · 45 atividades</span>
-  <a class="botao" data-comprar href="#oferta">Quero agora</a>
+  <span>A partir de <strong>R$ 9,90</strong></span>
+  <a class="botao" href="#oferta">Ver os planos</a>
 </div>
 
 <script>
   // ===== O QUE VOCÊ PODE MUDAR =====
-  // O link de pagamento (Hotmart, Kiwify, Cakto…). Enquanto estiver vazio, os botões levam até a oferta.
-  const LINK_DE_COMPRA = 'https://pay.cakto.com.br/e2azecg_1469312'
+  // Um link de pagamento (Cakto) para cada preço. Link vazio = o botão não leva ao pagamento e aparece um aviso.
+  const LINKS = {
+    basico:   'https://pay.cakto.com.br/8hnzvkg',                                          // Plano Básico, R$ 9,90
+    completo: 'https://pay.cakto.com.br/e2azecg_1469312',  // Plano Completo, R$ 27
+    desconto: 'https://pay.cakto.com.br/ik3pkv7',                                          // Completo com desconto, R$ 17 (downsell e pop-up de saída)
+  }
+  const VALORES = { basico: 9.9, completo: 27, desconto: 17 }
   // Os bônus: { nome, curto, descricao, imagem, alt, valor } — o valor é quanto ele custaria à parte (só o número).
   // Sem valor, o cartão diz só "incluído de presente".
   const BONUS = [
@@ -211,13 +248,79 @@
   ]
   // =================================
 
-  const temLink = /^https:\/\//.test(LINK_DE_COMPRA)
-  document.querySelectorAll('[data-comprar]').forEach((a) => {
-    if (temLink) { a.href = LINK_DE_COMPRA; a.rel = 'noopener' }
-    // Avisa o pixel do Facebook quando a pessoa clica para comprar.
-    a.addEventListener('click', () => { if (temLink && window.fbq) fbq('track', 'InitiateCheckout', { value: 27, currency: 'BRL' }) })
+  const temLink = (plano) => /^https:\/\//.test(LINKS[plano] || '')
+  let comprou = false
+  // Avisa o pixel do Facebook e guarda que a pessoa foi para o pagamento.
+  const irComprar = (plano) => {
+    comprou = true
+    if (window.fbq) fbq('track', 'InitiateCheckout', { value: VALORES[plano], currency: 'BRL', content_name: plano })
+  }
+  document.querySelectorAll('[data-plano]').forEach((a) => {
+    const plano = a.dataset.plano
+    if (temLink(plano)) { a.href = LINKS[plano]; a.rel = 'noopener' }
+    a.addEventListener('click', (e) => {
+      if (!temLink(plano)) { e.preventDefault(); document.getElementById('sem-link').hidden = false; fecharJanela(); return }
+      irComprar(plano)
+    })
   })
-  if (!temLink) document.getElementById('sem-link').hidden = false
+  if (!['basico', 'completo', 'desconto'].every(temLink)) document.getElementById('sem-link').hidden = false
+
+  // ----- janela de desconto (downsell e saída) -----
+  const janela = document.getElementById('janela')
+  const nao = document.getElementById('janela-nao')
+  // O desconto aparece no máximo 1 vez a cada 24 h em cada aparelho.
+  const CHAVE_SAIDA = 'pa-desconto-visto'
+  const lerVisto = () => { try { return Date.now() - Number(localStorage.getItem(CHAVE_SAIDA) || 0) < 864e5 } catch (e) { return false } }
+  const marcarVisto = () => { try { localStorage.setItem(CHAVE_SAIDA, String(Date.now())) } catch (e) {} }
+  let jaMostrouSaida = lerVisto()
+  function abrirJanela(tipo) {
+    if (tipo === 'saida') {
+      document.getElementById('janela-icone').textContent = '🎁'
+      document.getElementById('janela-titulo').textContent = 'Espera! Antes de sair…'
+      document.getElementById('janela-texto').innerHTML = 'Preparamos um desconto só para você levar o <b>Plano Completo</b>, com os 2 bônus e as atualizações.'
+      nao.textContent = 'Não, obrigado'
+      nao.onclick = (e) => { e.preventDefault(); fecharJanela() }
+    } else {
+      document.getElementById('janela-icone').textContent = '⚠️'
+      document.getElementById('janela-titulo').textContent = 'Peraí! Tem certeza?'
+      document.getElementById('janela-texto').innerHTML = 'Por R$ 9,90 você leva só as atividades: <b>sem os 2 bônus e sem as atualizações.</b>'
+      nao.textContent = 'Não, obrigado, quero só o básico por R$ 9,90'
+      nao.href = temLink('basico') ? LINKS.basico : '#oferta'
+      nao.onclick = (e) => {
+        if (!temLink('basico')) { e.preventDefault(); document.getElementById('sem-link').hidden = false; fecharJanela(); return }
+        irComprar('basico')
+      }
+    }
+    jaMostrouSaida = true
+    marcarVisto()
+    janela.hidden = false
+    document.body.classList.add('com-janela')
+    janela.querySelector('[data-plano]').focus({ preventScroll: true })
+  }
+  function fecharJanela() {
+    janela.hidden = true
+    document.body.classList.remove('com-janela')
+  }
+  document.getElementById('botao-basico').addEventListener('click', () => abrirJanela('downsell'))
+  document.getElementById('janela-fechar').addEventListener('click', fecharJanela)
+  janela.addEventListener('click', (e) => { if (e.target === janela) fecharJanela() })
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !janela.hidden) fecharJanela() })
+
+  // Pop-up de saída: uma vez por visita, depois de 8 s na página.
+  // No computador: o mouse sai pelo topo da janela. No celular: a pessoa sobe a página rápido.
+  const inicio = Date.now()
+  function tentarSaida() {
+    if (jaMostrouSaida || comprou || !janela.hidden || Date.now() - inicio < 15000 || lerVisto()) return
+    abrirJanela('saida')
+  }
+  document.addEventListener('mouseout', (e) => { if (!e.relatedTarget && e.clientY <= 0) tentarSaida() })
+  let ultimoY = scrollY, ultimoT = Date.now()
+  addEventListener('scroll', () => {
+    const agora = Date.now(), y = scrollY
+    const subiu = ultimoY - y, tempo = agora - ultimoT
+    if (matchMedia('(pointer: coarse)').matches && y > innerHeight && subiu > 400 && tempo < 300) tentarSaida()
+    if (tempo > 150) { ultimoY = y; ultimoT = agora }
+  }, { passive: true })
 
   const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
   const bonusValidos = BONUS.filter((b) => b && b.nome)
@@ -230,12 +333,9 @@
           <span class="bonus-tag">🎁 Bônus ${i + 1}</span>
           <h3>${esc(b.nome)}</h3>
           ${b.descricao ? `<p>${esc(b.descricao)}</p>` : ''}
-          <span class="bonus-valor">${b.valor ? `Valeria <s>R$ ${esc(b.valor)}</s> · ` : ''}<b>incluído de presente</b></span>
+          <span class="bonus-valor">${b.valor ? `Valeria <s>R$ ${esc(b.valor)}</s> · ` : ''}<b>de presente no Plano Completo</b></span>
         </div>
       </div>`).join('')
-    const c = document.getElementById('check-bonus')
-    c.hidden = false
-    c.textContent = `+ ${bonusValidos.length === 1 ? 'Bônus' : bonusValidos.length + ' bônus'}: ${bonusValidos.map((b) => b.curto || b.nome).join(' e ')}`
   }
 
   // Barra fixa do celular: aparece depois do topo e some na oferta.
